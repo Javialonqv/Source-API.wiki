@@ -26,44 +26,56 @@ This folder is located **ONLY** in the Main App Project (defined by the SourceCo
 The files located inside this folder can be loaded later using the `Resources` API class.
 
 ## Source API Classes and Methods
-### Application `Toolkit for the general use of the Source API.`
-`Application.dataPath` Points to the data folder of the app.\
-`Application.persistentDatapath` Points to a user folder specifically maded for this app. Perfect for storing USER data.\
-`Application.isFocus` Specifies if this app is the active window.\
-`Application.isDebugBuild` Specifies if the app is in a debug build.\
-`Application.systemLanguage` Specifies the system language of the current user.\
+### Application
+**Toolkit for the general use of the Source API.**
+
+`dataPath` Points to the data folder of the app.\
+`persistentDatapath` Points to a user folder specifically maded for this app. Perfect for storing USER data.\
+`isFocus` Specifies if this app is the active window.\
+`isDebugBuild` Specifies if the app is in a debug build.\
+`systemLanguage` Specifies the system language of the current user.\
 `Init() or Init(windowTitle)` Initialize the Source API. Needs to be called at the start of the runtime.\
 `Quit() or Quit(exitCode)` Stops the code execution and exits of the app.\
 `Run(url)` Runs a local file in the machine or an online URL.
-### AudioSource `Toolkit for audio managment.`
+### AudioSource
+**Toolkit for audio managment.**
+
 `isPlaying` Specifies if the audio is currently playing.\
 `audioPath` Spceifies the path to the audio file.\
 `volume` Specifies the volume of the audio.\
 `loop` Specifies if the audio should be on a loop.\
 `Play()` Plays the loaded audio file.\
 `Play(audioPath)` Plays an audio file without a AudioSource class instance.
-### Debug `Toolkit for debugging the Source application.`
-`Debug.isLoggerActive` Specifies if the app stills connected to the Source Launcher.\
-`Debug.isDebugBuild` Specifies if the app is in a debug build.\
-`Debug.Log(obj)` Logs an object if the logger it's active.\
-`Debug.LogInfo(obj)` Logs an object as info if the logger it's active.\
-`Debug.LogWarning(obj)` Logs an object as a warning if the logger it's active.\
-`Debug.LogError(obj)` Logs an object as an error if the logger it's active.
-### JsonUtility `Toolkit for managing JSON texts.`
+### Debug
+**Toolkit for debugging the Source application.**
+
+`isLoggerActive` Specifies if the app stills connected to the Source Launcher.\
+`isDebugBuild` Specifies if the app is in a debug build.\
+`Log(obj)` Logs an object if the logger it's active.\
+`LogInfo(obj)` Logs an object as info if the logger it's active.\
+`LogWarning(obj)` Logs an object as a warning if the logger it's active.\
+`LogError(obj)` Logs an object as an error if the logger it's active.
+### JsonUtility
+**Toolkit for managing JSON texts.**
+
 `ToJson(obj, prettyPrint)` Converts the public properties from a .NET object to a JSON string.\
 `FromJson<T>(json)` Converts a JSON text to a .NET object.\
 `FromJson(json, obj)` Converts a JSON text and set it to the specified .NET object.\
 `ReadJsonProperty<T>(json, propertyName)` Deserialize the specified property from the specified json text.
-### Resources `Toolkit for loading resources files inside of the "Content" folder.`
+### Resources
+**Toolkit for loading resources files inside of the "Content" folder.**
+
 `Load<T>(fileName)` Loads a specified file from the "Content" folder if exists.\
 `Load(fileName)` Loads a specified file from the "Content" folder if exists.\
 `GetFullFilePath(fileName)` Gets the full file path of the specified resource file.
-### Window `Handles the size and other settings of the app's window.`
-`MAIN_WIDTH` Represents a const of the default width of the window.
-`MAIN_HEIGHT` Represents a const of the default height of the window.
-`width` Represents the width of the window.
-`height` Represents the height of the window.
-`title` Represents the title of the window.
+### Window
+**Handles the size and other settings of the app's window.**
+
+`MAIN_WIDTH` Represents a const of the default width of the window.\
+`MAIN_HEIGHT` Represents a const of the default height of the window.\
+`width` Represents the width of the window.\
+`height` Represents the height of the window.\
+`title` Represents the title of the window.\
 `SetWindowSize(width, height, setBufferSize)` Sets the window size.
 
 ## Preprocessor directives
