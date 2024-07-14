@@ -15,14 +15,14 @@ Here you can add all the logic than you want.
 ### Game `Main class for the creating of a game using the Source Game Engine.`
 `Game.Run()` Inits the game engine and call the Start() method of all the MainBrain classes instantiated before this method executes.
 ### GameObject `The main class to instantiate objects into the game using the Source Game Engine.`
-`GameObject.name` Specifies the name of the object.
-`GameObject.position` Specifies the position of the object.
-`GameObject.parent` Specifies the parent object of this one.
-`GameObject.activeInHierarchy` Specifies if the current object is active in the hierarchy of objects.
-`GameObject.AddComponent<T>()` Adds a new component into the GameObject.
-`GameObject.GetComponent<T>()` Gets a component from the GameObject.
-`GameObject.GetComponents<T>()` Gets all the components as the same type from the GameObject.
-`GameObject.TryGetComponent<T>(out T component)` Tries to get a component from the GameObject.
-`GameObject.GetChild(index)` Returns a child by index.
-`GameObject.SetActive(state)` Activates/Deactivates the GameObject, depending on the given true or false value.
-`GameObject.Find(name) or Find(name, includeInactive)` Tries to find a GameObject with the specified name.
+`GameObject.name` Specifies the name of the object.\
+`GameObject.position` Specifies the position of the object.\
+`GameObject.parent` Specifies the parent object of this one.\
+`GameObject.activeInHierarchy` Specifies if the current object is active in the hierarchy of objects.\
+`GameObject.AddComponent<T>()` Adds a new component into the GameObject.\
+`GameObject.GetComponent<T>()` Gets a component from the GameObject.\
+`GameObject.GetComponents<T>()` Gets all the components as the same type from the GameObject.\
+`GameObject.TryGetComponent<T>(out T component)` Tries to get a component from the GameObject.\
+`GameObject.GetChild(index)` Returns a child by index.\
+`GameObject.SetActive(state)` Activates/Deactivates the GameObject, depending on the given true or false value.\
+`GameObject.Find(name) or Find(name, includeInactive)` Tries to find a GameObject with the specified name.\
