@@ -26,3 +26,10 @@ Here you can add all the logic than you want.
 `GameObject.GetChild(index)` Returns a child by index.\
 `GameObject.SetActive(state)` Activates/Deactivates the GameObject, depending on the given true or false value.\
 `GameObject.Find(name) or Find(name, includeInactive)` Tries to find a GameObject with the specified name.\
+### Input `Main class for the managment of the Input system.`
+`Input.GetKey(consoleKey)` Returns true while the specified key is pressed.
+`Input.GetKeyDown(consoleKey)` Returns true during the frame the user is pressing the specified key.
+`Input.GetKeyUp(consoleKey)` Returns true during the frame the user is releasing the specified key.
+`Input.GetButton(buttonName)` Returns true while the specified button identified as buttonName is pressed.
+`Input.GetButtonDown(buttonName)` Returns true during the frame the user is pressing the specified button identified as buttonName.
+`Input.GetButtonUp(buttonName)` Returns true during the frame the user is releasing the specified button identified as buttonName.
