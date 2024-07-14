@@ -11,6 +11,13 @@ There's a template called *Source Game Engine Class* with two methods in it:\
 
 Here you can add all the logic than you want.
 
+## SourceConfig.json file
+There's a new value in this file, a new one called `buttons`, which contains all the keys that are linked to a single action.\
+For example, the action "Jump" has the keys "Spacebar" and "UpArrow" by default.
+
+## Source Game Engine Class Template
+In the releases tab, there's a class template for Visual Studio, with which you'll be able to create classes for GameObjects from the Game Engine directly.
+
 ## Game Engine Classes and Methods
 ### Game `Main class for the creating of a game using the Source Game Engine.`
 `Game.Run()` Inits the game engine and call the Start() method of all the MainBrain classes instantiated before this method executes.
@@ -34,11 +41,11 @@ Here you can add all the logic than you want.
 `Input.GetButtonDown(buttonName)` Returns true during the frame the user is pressing the specified button identified as buttonName.\
 `Input.GetButtonUp(buttonName)` Returns true during the frame the user is releasing the specified button identified as buttonName.
 ### MainBrain `Main class for the managment of the Source Game Engine classes.`
-`MainBrain.print(message)` Logs an object if the logger it's active.
+`MainBrain.print(message)` Logs an object if the logger it's active.\
 `MainBrain.Invoke(method, delay)` Invokes a method in time seconds.
 ### Time `Class for the managment of the Time on the Source Game Engine.`
-`Time.time` The elapsed time since the runtime start.
+`Time.time` The elapsed time since the runtime start.\
 `Time.deltaTime` The interval in seconds from the last frame to the current one.
 ### Vector2 `Represents a two dimensions vector.`
-`Vector2.x` X component of the vector.
+`Vector2.x` X component of the vector.\
 `Vector2.y` Y component of the vector.
