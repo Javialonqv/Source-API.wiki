@@ -32,4 +32,4 @@ Here you can add all the logic than you want.
 `Input.GetKeyUp(consoleKey)` Returns true during the frame the user is releasing the specified key.\
 `Input.GetButton(buttonName)` Returns true while the specified button identified as buttonName is pressed.\
 `Input.GetButtonDown(buttonName)` Returns true during the frame the user is pressing the specified button identified as buttonName.\
-`Input.GetButtonUp(buttonName)` Returns true during the frame the user is releasing the specified button identified as buttonName.\
+`Input.GetButtonUp(buttonName)` Returns true during the frame the user is releasing the specified button identified as buttonName.
