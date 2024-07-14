@@ -70,7 +70,8 @@ There are some components that can be attached to a GameObject, you can add as m
 **The main class for adding components to a GameObject.**
 
 `gameObject` The GameObject where the class is attached.\
-`position` The position of the GameObject where the class is attached.
+`position` The position of the GameObject where the class is attached.\
+`enabled` Specifies if the specified component is enabled or not.
 ### Text
 **The component for GameObjects to render text on the screen.**
 `text` The text to render.\
@@ -78,3 +79,7 @@ There are some components that can be attached to a GameObject, you can add as m
 `color` The color of the text.
 ### MainBrain classes
 All the *Source Game Engine Classes* inherit from MainBrain and can be added as Components to a GameObject.
+
+## Attributes
+There are some attributes that can be used into the *Source Game Engine Classes*:\
+`ExecuteOnGameObjectDisabled` Specifies if the class methods should be executed even if the GameObject isn't active.
