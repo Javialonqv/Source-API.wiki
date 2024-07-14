@@ -49,3 +49,15 @@ In the releases tab, there's a class template for Visual Studio, with which you'
 ### Vector2 `Represents a two dimensions vector.`
 `Vector2.x` X component of the vector.\
 `Vector2.y` Y component of the vector.
+
+## GameObject components
+There are some components that can be attached to a GameObject, you can add as many as you want.
+### Component (The main class) `The main class for adding components to a GameObject.`
+`Component.gameObject` The GameObject where the class is attached.\
+`Component.position` The position of the GameObject where the class is attached.
+### Text `The component for GameObjects to render text on the screen.`
+`Text.text` The text to render.\
+`Text.bgColor` The background color of the text.\
+`Text.color` The color of the text.
+### MainBrain classes
+All the *Source Game Engine Classes* inherit from MainBrain and can be added as Components to a GameObject.
