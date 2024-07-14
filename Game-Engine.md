@@ -33,3 +33,12 @@ Here you can add all the logic than you want.
 `Input.GetButton(buttonName)` Returns true while the specified button identified as buttonName is pressed.\
 `Input.GetButtonDown(buttonName)` Returns true during the frame the user is pressing the specified button identified as buttonName.\
 `Input.GetButtonUp(buttonName)` Returns true during the frame the user is releasing the specified button identified as buttonName.
+### MainBrain `Main class for the managment of the Source Game Engine classes.`
+`MainBrain.print(message)` Logs an object if the logger it's active.
+`MainBrain.Invoke(method, delay)` Invokes a method in time seconds.
+### Time `Class for the managment of the Time on the Source Game Engine.`
+`Time.time` The elapsed time since the runtime start.
+`Time.deltaTime` The interval in seconds from the last frame to the current one.
+### Vector2 `Represents a two dimensions vector.`
+`Vector2.x` X component of the vector.
+`Vector2.y` Y component of the vector.
