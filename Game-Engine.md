@@ -49,8 +49,10 @@ In the releases tab, there's a class template for Visual Studio, with which you'
 ### Vector2 `Represents a two dimensions vector.`
 `Vector2.x` X component of the vector.\
 `Vector2.y` Y component of the vector.
+### Components
+See more about this [here](https://github.com/Javialonqv/Source-API/wiki/Game-Engine#gameobject-components).
 
-## GameObject components
+## GameObject Components
 There are some components that can be attached to a GameObject, you can add as many as you want.
 ### Component (The main class) `The main class for adding components to a GameObject.`
 `Component.gameObject` The GameObject where the class is attached.\
