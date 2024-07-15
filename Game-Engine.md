@@ -74,6 +74,7 @@ There are some components that can be attached to a GameObject, you can add as m
 `enabled` Specifies if the specified component is enabled or not.
 ### Text
 **The component for GameObjects to render text on the screen.**
+
 `text` The text to render.\
 `bgColor` The background color of the text.\
 `color` The color of the text.
