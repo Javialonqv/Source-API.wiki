@@ -83,3 +83,4 @@ All the *Source Game Engine Classes* inherit from MainBrain and can be added as 
 ## Attributes
 There are some attributes that can be used into the *Source Game Engine Classes*:\
 `ExecuteOnGameObjectDisabled` Specifies if the class methods should be executed even if the GameObject isn't active.
+`RequireComponent(component)` Specifies which component is required and adds it.
