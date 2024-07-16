@@ -32,10 +32,10 @@ In the releases tab, there's a class template for Visual Studio, with which you'
 `activeInHierarchy` Specifies if the current object is active in the hierarchy of objects.\
 `activeSelf` The local active state of this GameObject.\
 `tag` The tag that identifies this GameObject.\
-`AddComponent<T>()` Adds a new component into the GameObject.\
-`GetComponent<T>() or GetComponent(type)` Gets a component from the GameObject.\
-`GetComponents<T>()` Gets all the components as the same type from the GameObject.\
-`TryGetComponent<T>(out T component)` Tries to get a component from the GameObject.\
+`AddComponent<T>() or AddComponent(componentType)` Adds a new component into the GameObject.\
+`GetComponent<T>() or GetComponent(componentType)` Gets a component from the GameObject.\
+`GetComponents<T>() or GetComponents(componentType)` Gets all the components as the same type from the GameObject.\
+`TryGetComponent<T>(out component) or TryGetComponent(componentType, out component)` Tries to get a component from the GameObject.\
 `GetChild(index)` Returns a child by index.\
 `SetActive(state)` Activates/Deactivates the GameObject, depending on the given true or false value.\
 `Find(name) or Find(name, includeInactive)` Tries to find a GameObject with the specified name.\
@@ -56,7 +56,11 @@ In the releases tab, there's a class template for Visual Studio, with which you'
 **Main class for the managment of the Source Game Engine classes.**
 
 `print(message)` Logs an object if the logger it's active.\
-`Invoke(method, delay)` Invokes a method in time seconds.
+`Invoke(method, delay)` Invokes a method in time seconds.\
+`AddComponent<T>() or AddComponent(componentType)` Adds a new component into the GameObject.\
+`GetComponent<T>() or GetComponent(componentType)` Gets a component from the GameObject.\
+`GetComponents<T>() or GetComponents(componentType)` Gets all the components as the same type from the GameObject.\
+`TryGetComponent<T>(out component) or TryGetComponent(componentType, out component)` Tries to get a component from the GameObject.
 ### Time
 **Class for the managment of the Time on the Source Game Engine.**
 
