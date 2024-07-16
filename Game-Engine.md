@@ -31,17 +31,21 @@ In the releases tab, there's a class template for Visual Studio, with which you'
 `parent` Specifies the parent object of this one.\
 `activeInHierarchy` Specifies if the current object is active in the hierarchy of objects.\
 `activeSelf` The local active state of this GameObject.\
+`tag` The tag that identifies this GameObject.\
 `AddComponent<T>()` Adds a new component into the GameObject.\
-`GetComponent<T>()` Gets a component from the GameObject.\
+`GetComponent<T>() or GetComponent(type)` Gets a component from the GameObject.\
 `GetComponents<T>()` Gets all the components as the same type from the GameObject.\
 `TryGetComponent<T>(out T component)` Tries to get a component from the GameObject.\
 `GetChild(index)` Returns a child by index.\
 `SetActive(state)` Activates/Deactivates the GameObject, depending on the given true or false value.\
 `Find(name) or Find(name, includeInactive)` Tries to find a GameObject with the specified name.\
+`FindWithTag(tag)` Tries to find a GameObject with the specified tag.\
+`FindGameObjectsWithTag(tag)` Tries to find all the GameObjects with the specified tag.\
 `CompareTag(tag)` Is this GameObject tagget with tag?
 ### Input
 **Main class for the managment of the Input system.**
 
+`anyKey` Specifies if any key is pressed on the current frame.\
 `GetKey(consoleKey)` Returns true while the specified key is pressed.\
 `GetKeyDown(consoleKey)` Returns true during the frame the user is pressing the specified key.\
 `GetKeyUp(consoleKey)` Returns true during the frame the user is releasing the specified key.\
@@ -85,5 +89,5 @@ All the *Source Game Engine Classes* inherit from MainBrain and can be added as 
 
 ## Attributes
 There are some attributes that can be used into the *Source Game Engine Classes*:\
-`ExecuteOnGameObjectDisabled` Specifies if the class methods should be executed even if the GameObject isn't active.
-`RequireComponent(component)` Specifies which component is required and adds it.
+`[ExecuteOnGameObjectDisabled]` Specifies if the class methods should be executed even if the GameObject isn't active.\
+`[RequireComponent(component)]` Specifies which component is required and adds it.
