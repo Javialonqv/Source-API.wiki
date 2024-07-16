@@ -30,6 +30,7 @@ In the releases tab, there's a class template for Visual Studio, with which you'
 `position` Specifies the position of the object.\
 `parent` Specifies the parent object of this one.\
 `activeInHierarchy` Specifies if the current object is active in the hierarchy of objects.\
+`activeSelf` The local active state of this GameObject.\
 `AddComponent<T>()` Adds a new component into the GameObject.\
 `GetComponent<T>()` Gets a component from the GameObject.\
 `GetComponents<T>()` Gets all the components as the same type from the GameObject.\
@@ -37,6 +38,7 @@ In the releases tab, there's a class template for Visual Studio, with which you'
 `GetChild(index)` Returns a child by index.\
 `SetActive(state)` Activates/Deactivates the GameObject, depending on the given true or false value.\
 `Find(name) or Find(name, includeInactive)` Tries to find a GameObject with the specified name.\
+`CompareTag(tag)` Is this GameObject tagget with tag?
 ### Input
 **Main class for the managment of the Input system.**
 
