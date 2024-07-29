@@ -60,7 +60,9 @@ In the releases tab, there's a class template for Visual Studio, with which you'
 `AddComponent<T>() or AddComponent(componentType)` Adds a new component into the GameObject.\
 `GetComponent<T>() or GetComponent(componentType)` Gets a component from the GameObject.\
 `GetComponents<T>() or GetComponents(componentType)` Gets all the components as the same type from the GameObject.\
-`TryGetComponent<T>(out component) or TryGetComponent(componentType, out component)` Tries to get a component from the GameObject.
+`TryGetComponent<T>(out component) or TryGetComponent(componentType, out component)` Tries to get a component from the GameObject.\
+`FindObjectOfType<T>() or FindObjectOfType(type)` Tries to find an object of the specified type.\
+`FindObjectsOfType<T>() or FindObjectsOfType(type)` Tries to find all the objects of the specified type.
 ### Time
 **Class for the managment of the Time on the Source Game Engine.**
 
